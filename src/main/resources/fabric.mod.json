@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "verticalslotcycle",
+	"version": "${version}",
+	"name": "Vertical Slot Cycle",
+	"description": "Shows the three inventory slots above your selected hotbar slot beside the hotbar, and lets you cycle that column up or down with keybinds.",
+	"authors": ["mrdankkush"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.verticalslotcycle.VerticalSlotCycle"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
